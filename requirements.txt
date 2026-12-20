@@ -1,1 +1,2 @@
-# Student API extraction and BigQuery loading
+requests
+google-cloud-bigquery
