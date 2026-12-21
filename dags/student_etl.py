@@ -218,7 +218,7 @@ def load_to_bigquery(records):
         # WRITE_TRUNCATE replaces the existing table data.
         # This is suitable for our initial practice exercise.
         # For production, we will implement incremental loading.
-        write_disposition="WRITE_APPEND
+        write_disposition="WRITE_APPEND"
     )
 
     # Submit the records to BigQuery as a load job.
